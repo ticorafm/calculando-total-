@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ececec;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.card {
+  width: 300px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #bbb;
+  text-align: center;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.product-img {
+  width: 120px;
+  margin: 15px auto;
+}
+
+.price-label,
+.total-label {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.price, .total {
+  font-size: 22px;
+}
+
+.quantity-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.quantity-section button {
+  width: 35px;
+  height: 35px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.quantity-section button:hover {
+  background: #0056b3;
+}
+
+.quantity-section span {
+  font-size: 22px;
+  width: 30px;
+  display: inline-block;
+  text-align: center;
+}
